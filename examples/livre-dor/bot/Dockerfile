@@ -1,5 +1,5 @@
 # Build context: examples/livre-dor
-FROM python:3.12-slim
+FROM python:3.13-slim
 WORKDIR /srv/bot
 COPY bot/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
