@@ -1,5 +1,5 @@
 # Build context: examples/livre-dor (schema.sql lives beside api/)
-FROM python:3.12-slim
+FROM python:3.13-slim
 WORKDIR /srv/api
 COPY api/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
